@@ -372,6 +372,8 @@ model events_eventparticipation {
   country           String?         @db.VarChar(100)
   state_country     String?         @db.VarChar(200)
   heard_about_us    String?         @db.VarChar(120)
+  email             String?         @db.VarChar(254)
+  responses         Json?
   attended_sessions String[]        @default([])
   checked_in        Boolean         @default(false)
   checked_in_at     DateTime?       @db.Timestamptz(6)
